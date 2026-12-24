@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+	<head>
+    <meta charset="UTF-8" />
+    <title>LENNI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="style/style.css">
+	<meta charset="utf-8">
+</head>
+  <body class="body">
+  <header class="page-header">
+	<div class="page-header_container">
+		<a class="page-header__logo" href="#">
+		<img class="page-header__logo-icon"src="images/logo.svg" alt="logo">
+		</a>
+	
+    <nav class="page-header__nav">
+      <a class="page-header__nav-link" href="#">Мероприятия</a>
+      <a class="page-header__nav-link" href="#">Блог</a>
+      <a class="page-header__nav-link" href="#">О нас</a>
+      <a class="page-header__nav-link" href="#">Контакты</a>
+    </nav>
+	<div class="page-header_right-block">
+	<a class="page-header__user-link btn" href="#">Войти</a>	
+	</div>
+	</div>
+    
+  </header>
+  <main class="main">
+    <div class="events">
+        <section class="listing events__listing">
+        <h2 class="listing__section-title section-title">Мероприятия</h2>
+        <div class="listing__events-list">
+            <article class="event-card listing__event-card">
+                <a href="#" class="event-card__link">
+				<picture class="event-card__picture">
+				<img src="images/nirvana.png" class="event-card__img" alt="Nirvana" />
+                </picture>
+                <h3 class="event-card__title">Собрание и слушаем альбом Nirvana. Nirvana</h3>
+                <p class="event-card__description">Это третьий алюбой группы, выпущенный после смерти Кобейна # перед, содержащий студийный материал.</p>
+                </a>
+                <time datetime="2024-12-07T10:00">07.12.2024 | начало 10:00</time>
+            </article>
+            </div>
+        </section>
+		
+		<section class="listing events__listing">
+        <h2 class="listing__section-title section-title">Мероприятия</h2>
+        <div class="listing__events-list">
+            <article class="event-card listing__event-card">
+                <a href="#" class="event-card__link">
+				<picture class="event-card__picture">
+				<img src="images/nirvana.png" class="event-card__img" alt="Nirvana" />
+                </picture>
+                <h3 class="event-card__title">Собрание и слушаем альбом Nirvana. Nirvana</h3>
+                <p class="event-card__description">Это третьий алюбой группы, выпущенный после смерти Кобейна # перед, содержащий студийный материал.</p>
+                </a>
+                <time datetime="2024-12-07T10:00">07.12.2024 | начало 10:00</time>
+            </article>
+            </div>
+        </section>
+		
+		<section class="listing events__listing">
+        <h2 class="listing__section-title section-title">Мероприятия</h2>
+        <div class="listing__events-list">
+            <article class="event-card listing__event-card">
+                <a href="#" class="event-card__link">
+				<picture class="event-card__picture">
+				<img src="images/nirvana.png" class="event-card__img" alt="Nirvana" />
+                </picture>
+                <h3 class="event-card__title">Собрание и слушаем альбом Nirvana. Nirvana</h3>
+                <p class="event-card__description">Это третьий алюбой группы, выпущенный после смерти Кобейна # перед, содержащий студийный материал.</p>
+                </a>
+                <time datetime="2024-12-07T10:00">07.12.2024 | начало 10:00</time>
+            </article>
+            </div>
+        </section>
+		
+		<section class="listing events__listing">
+        <h2 class="listing__section-title section-title">Мероприятия</h2>
+        <div class="listing__events-list">
+            <article class="event-card listing__event-card">
+                <a href="#" class="event-card__link">
+				<picture class="event-card__picture">
+				<img src="images/nirvana.png" class="event-card__img" alt="Nirvana" />
+                </picture>
+                <h3 class="event-card__title">Собрание и слушаем альбом Nirvana. Nirvana</h3>
+                <p class="event-card__description">Это третьий алюбой группы, выпущенный после смерти Кобейна # перед, содержащий студийный материал.</p>
+                </a>
+                <time datetime="2024-12-07T10:00">07.12.2024 | начало 10:00</time>
+            </article>
+            </div>
+        </section>
+    </div>
+	
+	
+</main>
+
+  <footer class="page-footer">
+	<a class="page-footer__link" href="#">Контакты</a>
+  </footer>
+</body>
+</html>
+
+</html>

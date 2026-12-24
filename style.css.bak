@@ -1,0 +1,231 @@
+body
+{
+	font-size: 12;
+	background-repeat: repeat-x;
+	
+}
+h3
+{
+	text-align: right;
+	color: #0000CF;
+}
+h2
+{
+	text-align: center;
+	font-weight: bolder;
+}
+p
+{
+	text-align: left;
+	font-weight: bolder;
+	font-size: 16;
+	margin-left: 10px;
+	position: relative;
+    bottom: 30;
+}
+form
+{
+	background-color: #fff;
+	width: 30%;
+	margin: auto;
+	padding-bottom: 20px;
+	padding-top: 5px;
+	border: solid 3px #000;
+}
+input
+{
+	margin-left: 10px;
+}
+select
+{
+	margin-left: 10px;
+}
+script
+{
+	font-size: 20px;
+}
+#container
+{
+	position: relative;
+	background-image: url('RVP_4_laba.jpg');
+	background-size: 100%;
+	background-position: center;
+	width: 100%;
+	height: 190px;
+	
+}
+#center
+{
+	text-align: center;
+}
+#map
+{
+	width:70%; 
+	height:500px;
+	margin: auto;
+}
+.divs
+{
+	position: relative;
+	margin-left: 20px;
+	margin-top: 10px;
+	background-color: #cc80ff;
+	width: 5%;
+	text-align: center;
+	padding: 5px;
+}
+img
+{
+	width: 15%;
+	position: relative;
+    bottom: 30;
+}
+.div_menu
+{
+	width: 100px;
+	height: 300px;
+	overflow: hidden;
+	cursor: pointer;
+	border: 2px solid #000000;
+	border-radius: 10px;
+	box-sizing: border-box;
+}
+.div_menu img
+{
+	width: 200px;
+	height: 300px;
+	display: block;
+}
+.menu
+{
+	display: flex;
+        gap: 5px;
+}
+.title
+{
+	width: 25%;
+	overflow: hidden;
+	cursor: pointer;
+	border: 2px solid #000000;
+	border-radius: 10px;
+	box-sizing: border-box;	
+	padding: 2%;
+	display: inline-block;
+	vertical-align: top;
+	margin-left: 3%;
+}
+.onetitle
+{
+	margin-bottom: 20px;
+}
+.p_title
+{
+	text-align: center;
+	margin-bottom: 15px;
+	font-size: 18;
+}
+.p_text
+{	
+	font-size: 14px;
+	word-wrap: break-word;
+	overflow-wrap: break-word;
+}
+.p_data
+{
+	text-align: right;
+	font-size: 12;
+}
+.rating
+{
+	background-color: #e0b0ff;
+	width: 20%;
+	height: 20px;
+	display: inline-block;
+}
+.likes
+{
+	text-align: auto;
+	margin-top: 0px;
+}
+.square
+{
+	
+	position: relative; 
+	width: 20%;
+}
+
+ul
+{
+	list-style-type: circle;
+	color: #f80000;
+}
+ul1
+{
+	color: #f80000;
+	list-style-image: url('images/spisok.png');
+}
+a
+{
+	color: #0000CF;
+}
+textarea
+{
+	margin-left: 10px;
+}
+span
+{
+	color: #CF0000;
+	margin-left: 10px;
+}
+table
+{
+	width: 60%;
+	border: 2;
+	border-collapse: collapse;
+	border-color: #000;
+	font-size: 12;
+	font-family: Tahoma;
+	text-align: left;
+	background-color: #fff;
+	margin: auto;
+	
+}
+caption
+{
+	background-color: #000;
+	color: #ccc;
+	border: 1px solid #000;
+}
+th
+{
+	border: 1px solid #000;
+	vertical-align: top;
+	background-color: #eee;
+	padding-left: 5px;
+}
+.tr1
+{
+	background-color: #fff;
+}
+.tr1:hover
+{
+	background-color: #0ff;
+}
+tr:hover
+{
+	
+}
+td
+{
+	border: 1px solid #000;
+	padding-left: 5px;
+}
+.col1
+{
+	background-color: #eee;
+	width: 25%;
+}
+col
+{
+	width: 25%;
+}
